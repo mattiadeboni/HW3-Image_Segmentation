@@ -1,0 +1,10 @@
+{
+  "random_seed": 42,
+  "selected_k": 6,
+  "selected_lambdas": {
+    "kmeans": 0.5,
+    "gmm": 2.0,
+    "hierarchical": 0.5
+  },
+  "selection_criterion": "Mean composite score (mIoU + ARI + Boundary F1)/3 on BSDS500 val split"
+}

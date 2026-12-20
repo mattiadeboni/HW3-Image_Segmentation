@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# BSDS500 dataset (downloaded via dataset.py)
+data/
